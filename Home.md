@@ -4,7 +4,7 @@
 
 ## **사용법**
 
-- [PDF 관리 도구]()
+- [PDF 관리 도구](https://github.com/hyngng/pascal.drill/wiki/PDF-%EB%B3%91%ED%95%A9-%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [하이퍼링크]()
 - [하이퍼링크]()
 
